@@ -14,7 +14,8 @@ Research into the various online terrain databases is documented in the PDF: htt
 
 The database used is this code is the SRTM database listed at the bottom of Kelly's table. Data was downloaded from files accessible here: http://dds.cr.usgs.gov/srtm/version2_1/SRTM3/Islands/ (for DEEPWAVE & NOMADSS). 
 
-Since then, this data source has been used as it seems to be better: http://www.viewfinderpanorama.org/dem3/ (followed by file names like SK59.zip)
+Since then, this data source has been used as it seems to be better: http://www.viewfinderpanoramas.org/dem3.html. Individual DEMs can be accessed at 
+http://www.viewfinderpanorama.org/dem3/(followed by file names like SK59.zip)
 
 This database contains a lot of the SRTM values but provides corrections where the synthetic-aperture-radar technique had problems, like on the west shore of New Zealand's South Island where the steep cliffs caused problems from shadowing and high variability within the pixel. On order to use this second source, the code required some small changes in address generation to translate from desired lat-lon to the .zip files because they are named differently from those in the dds repository. 
 
